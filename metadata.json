@@ -1,0 +1,6 @@
+{
+  "name": "Travel Budget Calculator",
+  "description": "Estimate your total trip budget by category, add a safety margin, and see how much to save each month for 6, 9, or 12 months.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
